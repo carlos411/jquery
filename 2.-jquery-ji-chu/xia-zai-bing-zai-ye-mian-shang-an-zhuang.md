@@ -8,7 +8,7 @@
 
 
 
-在 **`jquery/practice/vendors/jquery/`** 資料夾中，建立檔名 **`jquery-4.0.0.min.js`** ，然後將原始碼全部複製，貼進剛建立的檔案並儲存。
+在 **`jquery/practice/vendors/jquery/`** 資料夾中，建立檔名 **`jquery-4.1.0.min.js`** ，然後將原始碼全部複製，貼進剛建立的檔案並儲存。
 
 然後在頁面上載入，開啟 `jquery/practice/index2.html` 檔案，改成如下(載入 jQuery 檔案，放在 **`</body>`** 之前)：
 
@@ -21,7 +21,7 @@
   </head>
   <body>
     
-    <script src="./vendors/jquery/jquery-4.0.0.min.js"></script>
+    <script src="./vendors/jquery/jquery-4.1.0.min.js"></script>
   </body>
 </html>
 ```
